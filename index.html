@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tạp hóa GenZ</title>
+    <link rel="shortcut icon" href="favicon.jpeg" type="image/x-icon">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        /* Tùy chỉnh thanh cuộn cho đẹp mắt */
+        ::-webkit-scrollbar {
+            width: 0px;
+            background: transparent;
+        }
+        
+        /* Background tổng thể */
+        body {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex justify-center text-white">
+
+    <main class="w-full max-w-[500px] px-4 py-6 flex flex-col gap-5 relative">
+        
+        <header class="flex justify-between items-center">
+            <button class="bg-white/20 hover:bg-white/30 backdrop-blur-md px-4 py-1.5 rounded-full text-sm font-semibold flex items-center gap-2 transition">
+                <i class="fa-brands fa-tiktok"></i> TIKTOK
+            </button>
+            <button class="bg-white/20 hover:bg-white/30 w-8 h-8 rounded-full flex items-center justify-center hover:bg-gray-200 transition">
+                <i class="fa-solid fa-share-nodes text-sm"></i>
+            </button>
+        </header>
+
+        <section id="profile-section" class="flex flex-col items-center text-center gap-3 mt-2">
+            </section>
+
+        <section class="w-full relative">
+            <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none z-10">
+                <i class="fa-solid fa-magnifying-glass text-white/70"></i>
+            </div>
+            
+            <input type="text" id="searchInput" placeholder="Tìm kiếm bảo bối..." 
+                   class="w-full pl-11 pr-4 py-3 rounded-full bg-white/30 backdrop-blur-md text-white placeholder-white/70 focus:outline-none focus:ring-2 focus:ring-rose-400/70 transition shadow-lg text-sm font-medium">
+        </section>
+
+        <section id="product-list" class="flex flex-col gap-4 mt-2 pb-16">
+            </section>
+
+    </main>
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
